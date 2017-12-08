@@ -153,4 +153,4 @@
 <p style="text-align: justify;"><em>Note: for C9500-24Q / C9500-12Q, the Transceivers should be used with CVR-QSFP-SFP10G.</em></p>
 
 <div><strong><big>Conclusion</big></strong></div>
-<p style="text-align: justify;">The catalyst 9500 switches solve some persistent challenges of enterprise networks by utilizing platform innovations built around four key areas: security, Internet of Things (IoT) convergence, mobility and cloud readiness. There is no doubt that catalyst 9500 is leading us to a new era of faster and securer network. And if you need any transceiver for Cisco catalyst 9500 series, please contact us via www.fs.com. All the products offered by FS.COM are tested before shipping to ensure superior quality.</p>
+<p style="text-align: justify;">The catalyst 9500 switches solve some persistent challenges of enterprise networks by utilizing platform innovations built around four key areas: security, Internet of Things (IoT) convergence, mobility and cloud readiness. There is no doubt that catalyst 9500 is leading us to a new era of faster and securer network.</p>
